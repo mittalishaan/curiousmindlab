@@ -1,107 +1,447 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Community | CuriousMindLab</title>
+
   <link rel="stylesheet" href="style.css">
 </head>
+
+
 <body>
 
+<!-- =========================
+     NAVIGATION
+========================= -->
+
 <nav>
-  <a class="logo" href="index.html">🌼 CuriousMindLab</a>
-  <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+  <a class="logo" href="index.html">
+    🌼 CuriousMindLab
+  </a>
+
+  <button
+    class="menu-btn"
+    onclick="toggleMenu()"
+    aria-label="Open navigation menu"
+  >
+    ☰
+  </button>
 
   <div class="nav-links" id="navLinks">
+
     <a href="index.html">Home</a>
     <a href="about.html">Our Story</a>
     <a href="schedule.html">Schedule</a>
     <a href="volunteer.html">Volunteer</a>
     <a href="donate.html">Donation Drive</a>
-    <a href="community.html">Community</a>
+
+    <a href="community.html" class="active">
+      Community
+    </a>
+
     <a href="signup.html">Apply</a>
     <a href="faq.html">FAQ</a>
     <a href="contact.html">Contact</a>
+
   </div>
+
 </nav>
 
 
-<div class="container">
 
-  <h1>Our Community</h1>
-
-  <div class="card">
-    <h2>Learning grows through community.</h2>
-    <p>
-      CuriousMindLab works with local organizations, educators, volunteers,
-      and community leaders to expand access to free educational opportunities
-      for students.
-    </p>
-
-    <p>
-      We are grateful for the organizations and individuals who help us bring
-      hands-on learning, enrichment, and educational resources to more students
-      and families.
-    </p>
-  </div>
+<main class="container">
 
 
-  <h2>Community Collaborations</h2>
+  <!-- =========================
+       INTRO
+  ========================= -->
 
-  <p>
-    As CuriousMindLab grows, we are building relationships with schools,
-    libraries, nonprofits, and other community organizations that share our
-    commitment to education and opportunity.
-  </p>
+  <section class="community-hero">
 
-  <div class="grid">
+    <h1>Our Community</h1>
 
-    <!--
-    Add a card here after a real collaboration has taken place.
+    <div class="card community-intro">
 
-    Example:
+      <h2>Learning grows through community.</h2>
 
-    <div class="card">
-      <h3>Sunday Friends</h3>
       <p>
-        CuriousMindLab led a hands-on STEM activity station for students and
-        families in the Sunday Friends community.
+        CuriousMindLab works with local organizations to bring free,
+        hands-on STEM learning, enrichment, and educational resources
+        to students and families.
       </p>
+
+      <p>
+        We are grateful to the organizations that have welcomed us into
+        their communities and helped us create more opportunities for
+        students to explore, learn, and stay curious.
+      </p>
+
     </div>
-    -->
 
-  </div>
+  </section>
 
-  <div class="card">
+
+
+  <!-- =========================
+       COMMUNITY PARTNERS
+  ========================= -->
+
+  <section class="community-section">
+
+    <div class="section-heading">
+
+      <h2>Community Partners</h2>
+
+      <p>
+        Organizations we are grateful to collaborate with.
+      </p>
+
+    </div>
+
+
+    <div class="partner-grid">
+
+
+      <!-- Sunday Friends -->
+
+      <div class="partner">
+
+        <img
+          src="images/sunday-friends-logo.png"
+          alt="Sunday Friends"
+          loading="lazy"
+        >
+
+        <p>Sunday Friends</p>
+
+      </div>
+
+
+      <!-- Sobroto Foundation -->
+
+      <div class="partner">
+
+        <img
+          src="images/sobroto-foundation-logo.png"
+          alt="Sobroto Foundation"
+          loading="lazy"
+        >
+
+        <p>Sobroto Foundation</p>
+
+      </div>
+
+
+      <!-- San José Public Library -->
+
+      <div class="partner">
+
+        <img
+          src="images/sjpl-logo.png"
+          alt="San José Public Library"
+          loading="lazy"
+        >
+
+        <p>San José Public Library</p>
+
+      </div>
+
+
+    </div>
+
+  </section>
+
+
+
+  <!-- =========================
+       LEARNING IN ACTION
+  ========================= -->
+
+  <section class="community-section">
+
+    <div class="section-heading">
+
+      <h2>Learning in Action</h2>
+
+      <p>
+        A glimpse into CuriousMindLab workshops, STEM activities,
+        and community programs.
+      </p>
+
+    </div>
+
+
+    <div class="photo-preview-grid">
+
+
+      <img
+        src="images/community-1.jpg"
+        alt="Students participating in a CuriousMindLab math activity"
+        loading="lazy"
+      >
+
+
+      <img
+        src="images/community-2.jpg"
+        alt="Students working together during a CuriousMindLab program"
+        loading="lazy"
+      >
+
+
+      <img
+        src="images/community-3.jpg"
+        alt="Hands-on STEM learning with CuriousMindLab"
+        loading="lazy"
+      >
+
+
+      <img
+        src="images/community-4.jpg"
+        alt="Students exploring a STEM challenge"
+        loading="lazy"
+      >
+
+
+      <img
+        src="images/community-5.jpg"
+        alt="Interactive learning at a CuriousMindLab community program"
+        loading="lazy"
+      >
+
+
+      <img
+        src="images/community-6.jpg"
+        alt="Students participating in an educational activity"
+        loading="lazy"
+      >
+
+
+    </div>
+
+
+    <div class="photo-button-wrap">
+
+      <a
+        class="btn green"
+        href="gallery.html"
+      >
+        View More Photos
+      </a>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- =========================
+       WHAT WE DO IN THE COMMUNITY
+  ========================= -->
+
+  <section class="community-section">
+
+    <div class="section-heading">
+
+      <h2>STEM for Everyone</h2>
+
+      <p>
+        Our community programs are designed to make STEM approachable,
+        interactive, and engaging.
+      </p>
+
+    </div>
+
+
+    <div class="grid">
+
+
+      <div class="card">
+
+        <h3>Hands-On STEM</h3>
+
+        <p>
+          Students explore science through experiments,
+          demonstrations, predictions, and hands-on activities.
+        </p>
+
+      </div>
+
+
+      <div class="card">
+
+        <h3>Math & Problem Solving</h3>
+
+        <p>
+          Interactive challenges encourage students to experiment
+          with ideas, explain their reasoning, and discover different
+          ways to solve a problem.
+        </p>
+
+      </div>
+
+
+      <div class="card">
+
+        <h3>Community Learning</h3>
+
+        <p>
+          We work with community organizations to create free learning
+          opportunities for students and families from a wide range
+          of backgrounds.
+        </p>
+
+      </div>
+
+
+    </div>
+
+  </section>
+
+
+
+  <!-- =========================
+       COMING UP
+  ========================= -->
+
+  <section class="community-section">
+
+    <div class="section-heading">
+
+      <h2>Coming Up</h2>
+
+    </div>
+
+
+    <div class="card upcoming-card">
+
+      <p class="program-label">
+        January 2027
+      </p>
+
+      <h3>San José Public Library</h3>
+
+      <p>
+        CuriousMindLab will host a Mock AMC 8 Style Math Challenge
+        at the West Valley Branch Library.
+      </p>
+
+      <p>
+        Students will complete an original timed math challenge and
+        then explore selected problems, different solution approaches,
+        and useful problem-solving strategies together.
+      </p>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- =========================
+       COMMUNITY VOICES
+
+       Uncomment this section once
+       Ms. Tia sends her testimonial.
+  ========================= -->
+
+  <!--
+
+  <section class="community-section">
+
+    <div class="section-heading">
+
+      <h2>Community Voices</h2>
+
+      <p>
+        Feedback from the communities and organizations we work with.
+      </p>
+
+    </div>
+
+
+    <div class="testimonial">
+
+      <p class="testimonial-text">
+        “PLACE MS. TIA'S EXACT TESTIMONIAL HERE.”
+      </p>
+
+      <p class="testimonial-author">
+
+        <strong>Tia TranHoang, MPH</strong>
+
+        <br>
+
+        Community Health Manager, Sunday Friends
+
+      </p>
+
+    </div>
+
+  </section>
+
+  -->
+
+
+
+  <!-- =========================
+       COLLABORATE
+  ========================= -->
+
+  <section class="card collaboration-card">
+
     <h2>Work With CuriousMindLab</h2>
 
     <p>
-      Are you part of a school, library, nonprofit, or community organization?
-      We would be happy to explore opportunities to provide free workshops,
-      enrichment activities, educational resources, or other learning
-      opportunities for your students and families.
+      Are you part of a school, library, nonprofit, or community
+      organization? We would be happy to explore opportunities to
+      provide free STEM workshops, enrichment activities, educational
+      resources, or other learning opportunities for your students
+      and families.
     </p>
 
-    <a class="btn green" href="contact.html">
+    <a
+      class="btn green"
+      href="contact.html"
+    >
       Collaborate With Us
     </a>
-  </div>
 
-</div>
+  </section>
 
+
+</main>
+
+
+
+<!-- =========================
+     FOOTER
+========================= -->
 
 <footer>
-  <p><strong>CuriousMindLab</strong></p>
-
-  <p>Curiosity should never be limited by circumstance.</p>
 
   <p>
-    <a href="mailto:contactcuriousmindlab@gmail.com">
-      contactcuriousmindlab@gmail.com
-    </a>
+    <strong>CuriousMindLab</strong>
   </p>
 
   <p>
+    Curiosity should never be limited by circumstance.
+  </p>
+
+  <p>
+
+    <a href="mailto:contactcuriousmindlab@gmail.com">
+      contactcuriousmindlab@gmail.com
+    </a>
+
+  </p>
+
+
+  <p>
+
     <a
       href="https://www.instagram.com/contactcuriousmindlab/"
       target="_blank"
@@ -109,7 +449,9 @@
     >
       Instagram
     </a>
+
     |
+
     <a
       href="https://www.facebook.com/CuriousMindLab.org/"
       target="_blank"
@@ -117,7 +459,9 @@
     >
       Facebook
     </a>
+
     |
+
     <a
       href="https://www.linkedin.com/company/curiousmindlab/"
       target="_blank"
@@ -125,7 +469,9 @@
     >
       LinkedIn
     </a>
+
     |
+
     <a
       href="https://www.youtube.com/@CuriousMindLabOrg"
       target="_blank"
@@ -133,11 +479,14 @@
     >
       YouTube
     </a>
+
   </p>
+
 </footer>
 
 
 <script src="script.js"></script>
 
 </body>
+
 </html>
