@@ -31,3 +31,318 @@ h1{font-size:2.4rem}
 h2{font-size:1.9rem}
 .btn{display:block;width:100%;max-width:320px;margin:12px auto;text-align:center}
 }
+
+/* =========================================================
+   COMMUNITY PAGE
+========================================================= */
+
+/* Prevent nested community sections from inheriting
+   the global section padding */
+.container > .community-hero,
+.container > .community-section{
+  max-width:none;
+  margin-left:0;
+  margin-right:0;
+  padding-left:0;
+  padding-right:0;
+}
+
+
+/* -------------------------
+   INTRO
+------------------------- */
+
+.community-hero{
+  padding-top:0;
+  padding-bottom:20px;
+}
+
+.community-hero > h1{
+  text-align:center;
+  margin-top:0;
+  margin-bottom:32px;
+}
+
+.community-intro{
+  max-width:850px;
+  margin-left:auto;
+  margin-right:auto;
+}
+
+
+/* -------------------------
+   GENERAL SECTIONS
+------------------------- */
+
+.community-section{
+  padding-top:55px;
+  padding-bottom:55px;
+}
+
+.section-heading{
+  text-align:center;
+  margin-bottom:34px;
+}
+
+.section-heading h2{
+  margin-top:0;
+  margin-bottom:8px;
+}
+
+.section-heading p{
+  max-width:680px;
+  margin:0 auto;
+  color:#64748b;
+}
+
+
+/* =========================================================
+   COMMUNITY PARTNERS
+========================================================= */
+
+.partner-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  align-items:center;
+  gap:40px;
+
+  max-width:850px;
+  margin:35px auto 0;
+}
+
+.partner{
+  text-align:center;
+}
+
+.partner img{
+  display:block;
+
+  width:100%;
+  max-width:170px;
+  height:85px;
+
+  object-fit:contain;
+
+  margin:0 auto 14px;
+}
+
+.partner p{
+  margin:0;
+  font-weight:700;
+  color:#334155;
+}
+
+
+/* =========================================================
+   LEARNING IN ACTION
+========================================================= */
+
+.photo-preview-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:16px;
+}
+
+.photo-preview-grid img{
+  width:100%;
+  aspect-ratio:4 / 3;
+
+  object-fit:cover;
+  display:block;
+
+  border-radius:18px;
+
+  box-shadow:0 8px 20px rgba(15,23,42,.08);
+
+  transition:
+    transform .2s ease,
+    box-shadow .2s ease;
+}
+
+.photo-preview-grid img:hover{
+  transform:translateY(-3px);
+
+  box-shadow:0 13px 28px rgba(15,23,42,.13);
+}
+
+.photo-button-wrap{
+  text-align:center;
+  margin-top:28px;
+}
+
+
+/* =========================================================
+   COMING UP
+========================================================= */
+
+.upcoming-card{
+  max-width:800px;
+  margin-left:auto;
+  margin-right:auto;
+}
+
+.program-label{
+  margin:0 0 5px;
+
+  font-size:.82rem;
+  font-weight:800;
+
+  color:#2f6f4e;
+
+  text-transform:uppercase;
+  letter-spacing:.08em;
+}
+
+
+/* =========================================================
+   TESTIMONIAL
+========================================================= */
+
+.testimonial{
+  max-width:780px;
+
+  margin:0 auto;
+
+  padding:34px 38px;
+
+  background:#f0fdf4;
+
+  border:1px solid #dcfce7;
+  border-radius:24px;
+
+  box-shadow:0 12px 30px rgba(15,23,42,.06);
+}
+
+.testimonial-text{
+  margin-top:0;
+
+  font-size:1.15rem;
+  line-height:1.8;
+
+  color:#334155;
+}
+
+.testimonial-author{
+  margin-bottom:0;
+}
+
+
+/* =========================================================
+   COLLABORATE
+========================================================= */
+
+.collaboration-card{
+  max-width:900px;
+
+  margin:55px auto 10px;
+  text-align:center;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:768px){
+
+  .container > .community-hero,
+  .container > .community-section{
+    padding-left:0;
+    padding-right:0;
+  }
+
+  .community-hero{
+    padding-top:0;
+    padding-bottom:10px;
+  }
+
+  .community-hero > h1{
+    margin-bottom:24px;
+  }
+
+  .community-section{
+    padding-top:38px;
+    padding-bottom:38px;
+  }
+
+  .section-heading{
+    margin-bottom:25px;
+  }
+
+
+  /* Partners stay in one row */
+
+  .partner-grid{
+    grid-template-columns:repeat(3,1fr);
+    gap:12px;
+
+    margin-top:25px;
+  }
+
+  .partner img{
+    max-width:95px;
+    height:52px;
+
+    margin-bottom:8px;
+  }
+
+  .partner p{
+    font-size:.72rem;
+    line-height:1.3;
+  }
+
+
+  /* Photos become 2 columns */
+
+  .photo-preview-grid{
+    grid-template-columns:repeat(2,1fr);
+    gap:9px;
+  }
+
+  .photo-preview-grid img{
+    border-radius:12px;
+  }
+
+
+  /* Testimonial */
+
+  .testimonial{
+    padding:24px 20px;
+  }
+
+  .testimonial-text{
+    font-size:1.05rem;
+  }
+
+
+  .collaboration-card{
+    text-align:left;
+    margin-top:40px;
+  }
+
+  .collaboration-card .btn{
+    text-align:center;
+  }
+}
+
+
+/* =========================================================
+   VERY SMALL PHONES
+========================================================= */
+
+@media(max-width:420px){
+
+  .partner-grid{
+    gap:7px;
+  }
+
+  .partner img{
+    max-width:75px;
+    height:45px;
+  }
+
+  .partner p{
+    font-size:.65rem;
+  }
+
+}
