@@ -275,11 +275,10 @@ h2{font-size:1.9rem}
 }
 
 .testimonial-org-logo{
-  width:135px;
+  width:155px;
   height:auto;
   object-fit:contain;
-
-  margin-top:12px;
+  margin-top:8px;
 }
 /* =========================================================
    COLLABORATE
