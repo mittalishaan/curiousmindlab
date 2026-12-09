@@ -252,39 +252,35 @@ h2{font-size:1.9rem}
    TESTIMONIAL
 ========================================================= */
 
-.testimonial-author{
+.testimonial-author-block{
   display:flex;
   flex-direction:column;
   align-items:flex-start;
 
-  margin-top:28px;
+  margin-top:30px;
   padding-top:22px;
 
   border-top:1px solid #dcfce7;
-
-  line-height:1.45;
 }
 
-.testimonial-author strong{
-  color:#0f172a;
+.testimonial-author-block strong{
   font-size:1.05rem;
+  color:#0f172a;
   margin-bottom:2px;
 }
 
-.testimonial-author span{
-  color:#64748b;
+.testimonial-author-block span{
   font-size:.92rem;
+  color:#64748b;
 }
 
-.testimonial-logo{
-  width:145px;
+.testimonial-org-logo{
+  width:135px;
   height:auto;
-
   object-fit:contain;
 
   margin-top:12px;
 }
-
 /* =========================================================
    COLLABORATE
 ========================================================= */
