@@ -280,6 +280,90 @@ h2{font-size:1.9rem}
   object-fit:contain;
   margin-top:8px;
 }
+
+
+/* COMMUNITY VOICES */
+
+.community-voices-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 25px;
+}
+
+.voice-card {
+  background: #ffffff;
+  border: 1px solid #dce9df;
+  border-top: 4px solid #40916c;
+  border-radius: 14px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.25s ease;
+}
+
+.voice-card:hover {
+  transform: translateY(-4px);
+}
+
+.voice-card h3 {
+  color: #23764e;
+  font-size: 1.2rem;
+  margin: 0 0 15px;
+}
+
+.voice-quote {
+  font-size: 1rem;
+  font-style: italic;
+  line-height: 1.75;
+  color: #444;
+  flex-grow: 1;
+}
+
+.voice-author {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 16px;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.voice-author strong {
+  font-size: 1rem;
+  color: #263b30;
+}
+
+.voice-author span {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.voice-author img {
+  width: 100px;
+  height: 50px;
+  object-fit: contain;
+  object-position: left center;
+  margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+  .community-voices-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .voice-card {
+    transition: none;
+  }
+
+  .voice-card:hover {
+    transform: none;
+  }
+}
+
 /* =========================================================
    COLLABORATE
 ========================================================= */
