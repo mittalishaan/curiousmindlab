@@ -160,7 +160,72 @@
 
 </section>
 
+<!-- OUR IMPACT SECTION -->
 
+
+<section class="impact-section">
+  <h2>Our Impact</h2>
+
+  <div class="impact-grid">
+
+    <div class="impact-card" aria-label="72 students reached">
+      <span class="impact-number" data-target="72" aria-hidden="true">72</span>
+      <span class="impact-label">Students Reached</span>
+    </div>
+
+    <div class="impact-card" aria-label="20 laptops donated">
+      <span class="impact-number" data-target="20" aria-hidden="true">20</span>
+      <span class="impact-label">Laptops Donated</span>
+    </div>
+
+    <div class="impact-card" aria-label="50 school supply kits distributed">
+      <span class="impact-number" data-target="50" aria-hidden="true">50</span>
+      <span class="impact-label">School Supply Kits Distributed</span>
+    </div>
+
+  </div>
+
+  <p class="impact-date">Impact as of December 2026</p>
+</section>
+
+<script>
+  (() => {
+    const counters = document.querySelectorAll(".impact-number");
+
+    if (
+      !("IntersectionObserver" in window) ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) return;
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+
+        const counter = entry.target;
+        const target = Number(counter.dataset.target);
+        const duration = 1500;
+        const start = performance.now();
+
+        function animate(now) {
+          const progress = Math.min((now - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+
+          counter.textContent = Math.round(target * eased);
+
+          if (progress < 1) {
+            requestAnimationFrame(animate);
+          }
+        }
+
+        requestAnimationFrame(animate);
+        observer.unobserve(counter);
+      });
+    }, { threshold: 0.3 });
+
+    counters.forEach(counter => observer.observe(counter));
+  })();
+</script>
+<!-- END OUR IMPACT SECTION -->
 
   <!-- =========================
        LEARNING IN ACTION
